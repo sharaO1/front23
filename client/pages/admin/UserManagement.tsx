@@ -361,7 +361,15 @@ export default function UserManagement() {
                               <DropdownMenuItem
                                 onClick={() => {
                                   setSelectedUser(user);
-                                  setIsPermissionDialogOpen(true);
+                                  try {
+                                    const el =
+                                      document.activeElement as HTMLElement | null;
+                                    el?.blur?.();
+                                  } catch {}
+                                  setTimeout(
+                                    () => setIsPermissionDialogOpen(true),
+                                    10,
+                                  );
                                 }}
                               >
                                 <Eye className="mr-2 h-4 w-4" />{" "}
@@ -372,7 +380,15 @@ export default function UserManagement() {
                                   <DropdownMenuItem
                                     onClick={() => {
                                       setSelectedUser(user);
-                                      setIsRoleDialogOpen(true);
+                                      try {
+                                        const el =
+                                          document.activeElement as HTMLElement | null;
+                                        el?.blur?.();
+                                      } catch {}
+                                      setTimeout(
+                                        () => setIsRoleDialogOpen(true),
+                                        10,
+                                      );
                                     }}
                                   >
                                     <Edit className="mr-2 h-4 w-4" />{" "}
@@ -490,7 +506,15 @@ export default function UserManagement() {
                                 <DropdownMenuItem
                                   onClick={() => {
                                     setSelectedUser(user);
-                                    setIsPermissionDialogOpen(true);
+                                    try {
+                                      const el =
+                                        document.activeElement as HTMLElement | null;
+                                      el?.blur?.();
+                                    } catch {}
+                                    setTimeout(
+                                      () => setIsPermissionDialogOpen(true),
+                                      10,
+                                    );
                                   }}
                                 >
                                   <Eye className="mr-2 h-4 w-4" />
@@ -502,7 +526,15 @@ export default function UserManagement() {
                                     <DropdownMenuItem
                                       onClick={() => {
                                         setSelectedUser(user);
-                                        setIsRoleDialogOpen(true);
+                                        try {
+                                          const el =
+                                            document.activeElement as HTMLElement | null;
+                                          el?.blur?.();
+                                        } catch {}
+                                        setTimeout(
+                                          () => setIsRoleDialogOpen(true),
+                                          10,
+                                        );
                                       }}
                                     >
                                       <Edit className="mr-2 h-4 w-4" />
